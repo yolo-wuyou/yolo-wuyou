@@ -16,4 +16,8 @@ Open-source contributor focused on Python tooling, developer workflows, and reli
 - Small, reviewable fixes with regression coverage
 - Keeping contributor metadata private with GitHub's noreply identity
 
+## Independent project
+
+- [robotframework-rust-parser](https://github.com/yolo-wuyou/robotframework-rust-parser) — an experimental Rust parser and workspace index for Robot Framework tooling, with archived parity and performance checks.
+
 See my [open pull requests](https://github.com/yolo-wuyou?tab=pullrequests).
