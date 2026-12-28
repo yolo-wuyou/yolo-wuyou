@@ -1,23 +1,30 @@
 # yolo-wuyou
 
-Open-source contributor focused on Python tooling, developer workflows, and reliable regression tests.
+I work on Python developer tools and build parsers in Rust. My patches often start with a small example that reproduces a bug and becomes a regression test.
 
-## Selected contributions
+## Robot Framework tools
 
-- [SymPy #31881](https://github.com/sympy/sympy/pull/31881) — preserve assumptions and argument counts in srepr for undefined functions.
-- [tox #4795](https://github.com/tox-dev/tox/pull/4795) — allow spaces in open-ended INI environment ranges.
-- [python-prompt-toolkit #2218](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2218) — keep accented letters in word completion.
-- [Hermes Agent #173440](https://github.com/NousResearch/hermes-agent/pull/173440) — preserve denied writes and patches in pruned tool results.
-- [SoulSync #2871](https://github.com/Nezreka/SoulSync/pull/2871) and [#2872](https://github.com/Nezreka/SoulSync/pull/2872) — fix playlist artwork refresh and setup-state handling.
+[**robotframework-rust-parser**](https://github.com/yolo-wuyou/robotframework-rust-parser) is my experimental parser and incremental workspace index for Robot Framework 7.5.x. It returns Robot Framework's Python objects so editors and analysis tools can reuse them.
 
-## Current focus
+The [outline example](https://github.com/yolo-wuyou/robotframework-rust-parser/blob/main/examples/outline.py) locates tests, tasks and keywords without running a suite. It can also emit JSON Lines for other tools.
 
-- Python libraries and developer infrastructure
-- Small, reviewable fixes with regression coverage
-- Keeping contributor metadata private with GitHub's noreply identity
+```text
+examples/greeting.robot:5:0  test  Greet the team
+examples/shared.resource:2:0  keyword  Greet
+```
 
-## Independent project
+[Try the example](https://github.com/yolo-wuyou/robotframework-rust-parser#find-a-test-or-keyword-without-running-a-suite) · [中文使用说明](https://github.com/yolo-wuyou/robotframework-rust-parser/blob/main/README.zh-CN.md) · [Benchmarks](https://github.com/yolo-wuyou/robotframework-rust-parser/blob/main/BENCHMARKS.md)
 
-- [robotframework-rust-parser](https://github.com/yolo-wuyou/robotframework-rust-parser) — an experimental Rust parser and workspace index for Robot Framework tooling, with archived parity and performance checks.
+## Merged contributions
 
-See my [open pull requests](https://github.com/yolo-wuyou?tab=pullrequests).
+- [pyecharts #2510](https://github.com/pyecharts/pyecharts/pull/2510) · Fixed graph series placement when selecting Cartesian axes by index or ID.
+- [SoulSync #2871](https://github.com/Nezreka/SoulSync/pull/2871) · Preserved individual track covers when refreshing mirrored playlists.
+- [SoulSync #2872](https://github.com/Nezreka/SoulSync/pull/2872) · Kept saved settings intact when users revisited setup steps.
+
+## More patches
+
+- [SymPy #31881](https://github.com/sympy/sympy/pull/31881) · Preserve assumptions and argument counts when printing undefined functions with `srepr`.
+- [tox #4795](https://github.com/tox-dev/tox/pull/4795) · Support spaces in open-ended INI ranges such as `py3{13 -}`.
+- [prompt-toolkit #2218](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2218) · Keep accented letters in the prefix used for word completion.
+
+[Open pull requests](https://github.com/search?q=is%3Apr+author%3Ayolo-wuyou+is%3Aopen&type=pullrequests) · [Merged pull requests](https://github.com/search?q=is%3Apr+author%3Ayolo-wuyou+is%3Amerged&type=pullrequests)
