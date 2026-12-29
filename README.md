@@ -20,6 +20,7 @@ examples/shared.resource:2:0  keyword  Greet
 - [pyecharts #2510](https://github.com/pyecharts/pyecharts/pull/2510) · Fixed graph series placement when selecting Cartesian axes by index or ID.
 - [SoulSync #2871](https://github.com/Nezreka/SoulSync/pull/2871) · Preserved individual track covers when refreshing mirrored playlists.
 - [SoulSync #2872](https://github.com/Nezreka/SoulSync/pull/2872) · Kept saved settings intact when users revisited setup steps.
+- [Marked #4586](https://github.com/markedjs/marked/pull/4586) · Restarted the GFM debounce when an edit arrives before polling.
 
 ## More patches
 
